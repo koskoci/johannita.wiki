@@ -1,6 +1,6 @@
 GET /posts/2
 
-```{
+```JSON{
   "data": {
     "id": "2",
     "type": "posts",
@@ -15,7 +15,8 @@ GET /posts/2
   "jsonapi": {
     "version": "1.0"
   }
-}```
+}
+```
 
 GET /posts
 
