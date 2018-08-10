@@ -1,0 +1,1 @@
+* Need another ActiveMailer adapter with persistent backend like Sidekiq if we don't want to drop the mail queue upon restart
