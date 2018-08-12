@@ -10,3 +10,5 @@
 
 ### Kepzesek kozul melyik tobb alkalmas?
 * Van egy tablet, amin tudnatok a jelenleti ivet vezetni? (Vagy egy idoben tobb tanf. is futhat?)
+
+### Cancel event-nel ok megadasa?
