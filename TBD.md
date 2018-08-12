@@ -1,0 +1,1 @@
+* User regisztraciohoz milyen adatok kelljenek?
