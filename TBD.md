@@ -12,3 +12,5 @@
 * Van egy tablet, amin tudnatok a jelenleti ivet vezetni? (Vagy egy idoben tobb tanf. is futhat?)
 
 ### Cancel event-nel ok megadasa?
+
+### Kulonbozo eventekhez kulonbozo motivacios level kell?
