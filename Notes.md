@@ -1,0 +1,1 @@
+* Users can't change the event_category of an existing event.
