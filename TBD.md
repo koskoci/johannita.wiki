@@ -10,7 +10,9 @@
 
 ### Kepzesek kozul melyik tobb alkalmas?
 * Van egy tablet, amin tudnatok a jelenleti ivet vezetni? (Vagy egy idoben tobb tanf. is futhat?)
-
 ### Cancel event-nel ok megadasa?
-
 ### Kulonbozo eventekhez kulonbozo motivacios level kell?
+### Nevsorolvasas kepzeseken? Vizsga (ha van) azonos idopontban van a kepzessel?
+### Ugyeleti ismetlovizsga - szervezese/jelentkezes ra?
+### Onkentes lehetosegek
+Meghirdetes, jelentkezes VAGY legyen jelentkezes az event category-ra eloszor?
