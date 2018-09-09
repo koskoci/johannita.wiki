@@ -15,4 +15,5 @@
 ### Nevsorolvasas kepzeseken? Vizsga (ha van) azonos idopontban van a kepzessel?
 ### Ugyeleti ismetlovizsga - szervezese/jelentkezes ra?
 ### Onkentes lehetosegek
-Meghirdetes, jelentkezes VAGY legyen jelentkezes az event category-ra eloszor?
+* Meghirdetes, jelentkezes (mint kepzeseknel) VAGY
+* Jelentkezes az event category-ra eloszor? (pl. jelentkezem mentoszolgalati szekundalasra, elbiraljak, elfogadjak a jelentkezesemet majd kiirjak az idopontokat, jelentkezem alkalomra?)
