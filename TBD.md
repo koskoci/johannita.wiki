@@ -1,6 +1,6 @@
 ### User regisztraciohoz milyen adatok kelljenek?
-** email + password loginhoz
-** teljes nev
+  * email + password loginhoz
+  * teljes nev
 * ~anyja neve~
 * jogositvany kategoriak (mi relevans? csak B?)
 * jogositvany miota van
