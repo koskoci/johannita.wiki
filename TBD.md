@@ -1,4 +1,4 @@
-### User regisztraciohoz milyen adatok kelljenek?
+* User regisztraciohoz milyen adatok kelljenek?
   * email + password loginhoz
   * teljes nev
 * ~anyja neve~
