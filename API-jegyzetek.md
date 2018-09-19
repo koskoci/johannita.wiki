@@ -1,0 +1,1 @@
+* `PATCH /course_event/:id` nem lehet megvaltoztatni a `category`-t
